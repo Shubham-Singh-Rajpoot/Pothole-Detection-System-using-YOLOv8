@@ -1,0 +1,6 @@
+path: D:\pothole_detection_yolov11\dataset
+train: D:\pothole_detection_yolov11\dataset\images\train
+val: D:\pothole_detection_yolov11\dataset\images\val
+
+nc: 1
+names: ['pothole']
